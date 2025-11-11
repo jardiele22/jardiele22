@@ -5,7 +5,7 @@
 
 ## 🌟 Sobre mim
 
- •  👩🏻 Tenho 16 anos
+ •  👩🏻 Tenho 17 anos
 - 🎓 Estudante do **IFCE - Campus Maranguape**
 - 🏡 Moro em **Maranguape - CE**
 - 🏖️ Amo **viajar**, especialmente para a **praia**
